@@ -1,0 +1,21 @@
+/* src/styles/App.css */
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Optional: basic card padding for all cards */
+.card {
+  padding: 2em;
+}
+
+/* Optional: body reset */
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0b0f19;
+  color: #e5e7eb;
+}

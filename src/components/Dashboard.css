@@ -1,0 +1,73 @@
+.dash {
+    min-height: calc(100vh - 58px);
+    background: linear-gradient(160deg, #0b1020 0%, #121a2e 45%, #0ea5e9 140%);
+    padding: 28px 18px 48px;
+    color: #e5e7eb;
+  }
+  
+  .dash__hero {
+    text-align: center;
+    max-width: 900px; margin: 0 auto 24px;
+    background: rgba(2,6,23,.5);
+    border: 1px solid rgba(148,163,184,.18);
+    border-radius: 16px;
+    padding: 24px 18px;
+    animation: rise .5s ease-out both;
+  }
+  .dash__hero h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0 0 6px; }
+  .dash__hero p { color: #cbd5e1; margin: 0 0 14px; }
+  .dash__cta { display: flex; justify-content: center; gap: 10px; }
+  
+  .btn {
+    border: 0; cursor: pointer; border-radius: 12px; padding: 10px 16px;
+    font-weight: 700; transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+  }
+  .btn--primary { background: #22c55e; color: #0b0f19; }
+  .btn--primary:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(34,197,94,.3); }
+  .btn--ghost { background: transparent; color: #e2e8f0; border: 1px solid rgba(226,232,240,.35); }
+  .btn--ghost:hover { background: rgba(148,163,184,.12); }
+  
+  .dash__cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 14px;
+    max-width: 1100px; margin: 20px auto;
+  }
+  @media (max-width: 860px) {
+    .dash__cards { grid-template-columns: 1fr; }
+  }
+  
+  .card {
+    background: rgba(2,6,23,.55);
+    border: 1px solid rgba(148,163,184,.18);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.12);
+    transition: transform .25s ease;
+  }
+  .card:hover { transform: translateY(-4px); }
+  .card__title { color: #a5b4fc; font-weight: 700; margin-bottom: 6px; }
+  .card__value { font-size: 1.8rem; font-weight: 800; margin: 4px 0 8px; }
+  .card__hint { color: #cbd5e1; font-size: .95rem; }
+  .card__bar { background: rgba(100,116,139,.4); height: 8px; border-radius: 999px; overflow: hidden; }
+  .card__bar span { display: block; height: 100%; background: linear-gradient(90deg, #22c55e, #0ea5e9); }
+  
+  .dash__grid {
+    display: grid; gap: 14px;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    max-width: 1100px; margin: 16px auto 0;
+  }
+  @media (max-width: 980px) { .dash__grid { grid-template-columns: 1fr; } }
+  
+  .panel {
+    background: rgba(2,6,23,.55);
+    border: 1px solid rgba(148,163,184,.18);
+    border-radius: 16px;
+    padding: 18px;
+  }
+  .panel h3 { margin: 2px 0 12px; font-size: 1.2rem; }
+  .bullets { margin: 0 0 12px 16px; color: #e2e8f0; }
+  .bullets li { margin-bottom: 6px; }
+  
+  @keyframes rise { from { opacity:0; transform: translateY(6px);} to { opacity:1; transform: translateY(0);} }
+  
